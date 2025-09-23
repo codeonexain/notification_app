@@ -1,0 +1,22 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub/
+build/
+ios/Pods/
+android/.gradle/
+android/app/build/
+*.apk
+*.dill
+*.so
+*.sym
+*.zip
+*.jar
+*.keystore
+node_modules/
+.env
+.env.local
+.env.production
+*.log
+.DS_Storeandroid/services.json
+android/services.json
